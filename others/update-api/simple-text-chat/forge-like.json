@@ -1,0 +1,10 @@
+{
+  "homepage": "https://modrinth.com/mod/simple-text-chat",
+  "1.20.1": {
+    "1.1.2+mc1.20.1": "Dictionary, Advanced config, Sample Rate, Buffer length, Microphone Selection!!!",
+    "1.1.0+mc1.20.1": "More API Release Time!!!"
+  },
+  "promos": {
+    "1.20.1-recommended": "1.1.2+mc1.20.1"
+  }
+}
